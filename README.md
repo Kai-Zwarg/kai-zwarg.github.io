@@ -1,3 +1,3 @@
 # kai zwarg
 
-My personal website [here](kai-zwarg.github.io)
+My personal website [here](https://kai-zwarg.github.io/)
