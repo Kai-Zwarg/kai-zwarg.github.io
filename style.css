@@ -46,7 +46,7 @@ a:hover { background: var(--ink); color: var(--paper); text-decoration: none; }
   margin: 16px 0;
   background: linear-gradient(var(--maroon) 0 4px, var(--yellow) 4px 8px, var(--blue) 8px 12px);
 }
-nav { display: flex; flex-wrap: wrap; gap: 4px 8px; font-size: 20px; line-height: 1; }
+nav { display: flex; flex-wrap: wrap; gap: 4px 8px; font-size: 16px; line-height: 1; }
 nav a, .theme { padding: 10px 8px; text-decoration: none; }
 nav a:hover, nav a[aria-current] { background: var(--ink); color: var(--paper); }
 .theme {
@@ -54,7 +54,7 @@ nav a:hover, nav a[aria-current] { background: var(--ink); color: var(--paper); 
   border: 0;
   background: none;
   color: inherit;
-  font-size: 20px;
+  font-size: 16px;
   line-height: 1;
   cursor: pointer;
 }
@@ -69,21 +69,14 @@ h3 { margin: 0; font-size: 24px; font-weight: normal; line-height: 1.2; }
 p { margin: 8px 0; }
 main > p { margin-bottom: 20px; }
 ul { margin: 8px 0; padding-left: 22px; list-style: "- "; }
-.intro { display: flex; align-items: center; gap: 32px; margin-top: 32px; }
-.intro .art { flex: none; margin: 0; font: 20px/1 "Apple II", monospace; }
+.intro { margin-top: 40px; }
 
 .entry { margin: 0 0 20px; padding-top: 12px; border-top: 2px solid var(--ink); }
 .head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; }
 .head span { white-space: nowrap; }
 .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px 24px; }
-.private { padding: 0 8px; background: var(--ink); color: var(--paper); }
-.public { padding: 0 8px; background: var(--yellow); color: #000; }
+.tag { padding: 0 8px; background: var(--ink); color: var(--paper); }
 
-/* little preview window on the github page */
-.preview { margin: 12px 0; padding: 12px; border: 2px solid var(--ink); }
-pre.preview { overflow-x: auto; font: 20px/1.2 "VT323", monospace; }
-.icons { display: flex; flex-wrap: wrap; gap: 12px; }
-.icons img { width: 32px; height: 32px; image-rendering: pixelated; }
 .entry img.photo { display: block; max-width: 100%; margin: 12px 0; border: 2px solid var(--ink); }
 
 /* yellow highlight = text you still need to write */
@@ -94,7 +87,6 @@ footer { margin-top: 56px; padding-top: 12px; border-top: 2px solid var(--ink); 
 @media (max-width: 600px) {
   body { padding-top: 20px; }
   .title { font-size: 40px; }
-  .intro .art { display: none; }
   nav { gap: 0; margin: 0 -8px; }
 }
-@media print { nav, .theme, .art { display: none; } }
+@media print { nav { display: none; } }
